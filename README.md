@@ -1,4 +1,10 @@
-# OpenCrab + Gemini 4 Neon Medium on BIRD Mini-Dev 2026
+# OpenCrab BIRD Mini-Dev 2026 evaluation reports
+
+The [three-engine evaluation with Claude Opus 5.5](opus-2026/README.md) includes all 1,500 SQL predictions, database hashes and an offline scorer.
+
+The earlier SQLite-only submission below was withdrawn before merging. Its files remain here for reproducibility.
+
+## OpenCrab + Gemini 4 Neon Medium on BIRD Mini-Dev 2026
 
 **SQLite execution accuracy was 91.80% (459/500).** All 500 predictions ran successfully. This report covers the public development split and SQLite only. MySQL, PostgreSQL and the three-engine average are unevaluated.
 
