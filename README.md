@@ -1,5 +1,7 @@
 # OpenCrab BIRD Mini-Dev 2026 evaluation reports
 
+[OpenCrab with Claude Opus 5.6 and GPT-6.3 Astra](duo-2026/README.md) scored 95.00% overall EX in the initial three-engine development evaluation. The median over 5 fresh replays was 94.93%. The report includes all predictions, complete replays and pipeline comparisons.
+
 The [three-engine evaluation with Claude Opus 5.5](opus-2026/README.md) includes all 1,500 SQL predictions, database hashes and an offline scorer.
 
 The earlier SQLite-only submission below was withdrawn before merging. Its files remain here for reproducibility.

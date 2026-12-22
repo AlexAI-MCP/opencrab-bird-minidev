@@ -1,0 +1,142 @@
+{
+  "benchmark": "BIRD Mini-Dev 2026",
+  "revision": "5b256b5a9c17478f06ed6912612e9a14d17065c8",
+  "source_sha256": {
+    "mini_dev_sqlite.jsonl": "926af2a0d1b47e5d0d15a7aa8a34d4721007f4550a881555b6a89496b54a2606",
+    "mini_dev_mysql.jsonl": "4012f6afbcbe12733e64ac563192ff80d87a2664d55f41fe55a3bc71e15cfdc6",
+    "mini_dev_postgresql.jsonl": "ff8b561724d8e643bc906434e9e612cc43a782a385764f1c288ffe82c73cbc2c",
+    "sqlite/california_schools.sqlite": "c0903eec662e63068fd1d14403d3d6c1d473287fc10c4356333ea58f878db983",
+    "sqlite/card_games.sqlite": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+    "sqlite/codebase_community.sqlite": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+    "sqlite/debit_card_specializing.sqlite": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691",
+    "sqlite/european_football_2.sqlite": "f72f5c9b990371417288a67b27a02e601ef904d45525c2c9f7931fb01001c536",
+    "sqlite/financial.sqlite": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+    "sqlite/formula_1.sqlite": "79770caf966707e35516fa566e24b40ae515c74ec1ec4631235245645b87b24d",
+    "sqlite/student_club.sqlite": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77",
+    "sqlite/superhero.sqlite": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+    "sqlite/thrombosis_prediction.sqlite": "87583183c3dc472fba04de702965560a9d7c0a548836613f242317e0eeb83f00",
+    "sqlite/toxicology.sqlite": "4df4094208e0799d5e5f0e2b5bc5c415cf87b1208ebaf8f4c14c7af445b682c5",
+    "mysql/california_schools.sql.gz": "21791f6fdd9998c12a9f29915d074b8085bcb5ad3bf58ae9512743340d696010",
+    "mysql/card_games.sql.gz": "7e259e653c3c4f1dee20d66a29f87f4de5e302fdb1da0ee057c9a0eebd748386",
+    "mysql/codebase_community.sql.gz": "5dc67d060a4fff299b82cde852840efd8cc9fb3656929133125ef24481cd1cb6",
+    "mysql/debit_card_specializing.sql.gz": "947d489477f01900e5cd52af059601d62d701c0cd8b970e388a56c97cf9ba017",
+    "mysql/european_football_2.sql.gz": "62ca0593d134dd541c0211c1570334e6b0526890c2c35673aaea12bd207f5eae",
+    "mysql/financial.sql.gz": "a26719077566739a951d527e8db62895f6b53cd0c42f21ea4a2ee8bc2a0c7f49",
+    "mysql/formula_1.sql.gz": "2eac45f5eda92f867e544053d04e0d476a633e5635b3501ea3fd95f85ec31022",
+    "mysql/student_club.sql.gz": "e01d879b2bebe69e6111eb7f02c1dc50567b49c95024b48a076a5f4d76774c5b",
+    "mysql/superhero.sql.gz": "330915f84d308360097c8802b9777040a144777aa7ad9ffd235f465145e3dcbf",
+    "mysql/thrombosis_prediction.sql.gz": "ef1cca2426eb8e930c15d0d50d82fa0f69098235bac1db2c688a9afd5a9b8a39",
+    "mysql/toxicology.sql.gz": "890db37795020fa5135d3edb0797343466eb4b2026b5a99abb080d36b8b6bae8",
+    "postgresql/california_schools.sql.gz": "28f84180024fbdbbfc151d679a6231810f63fa0f1c92c671251e2a3f4b5dab50",
+    "postgresql/card_games.sql.gz": "20c0a1fa1e7d29d87fb0f0cf32cd878bd735d99b3d9227709a5b111bf7923fc4",
+    "postgresql/codebase_community.sql.gz": "8abc5c910c784dc133fb69ac66c894cba4a4948fdb03547b41672766ea024028",
+    "postgresql/debit_card_specializing.sql.gz": "95c11dce484e1af8261994a1c97ed1ab92ea86c5ee217f7fde9e7d5041cefc06",
+    "postgresql/european_football_2.sql.gz": "fd634a53f1aad8b03ed2535c2f27ddb37f6b9a66d20fd402f6170dd1f1d94ac4",
+    "postgresql/financial.sql.gz": "6d111d08ed187649c550e42e91d7615b5a3f7fa809e5c9ccb18a555f1c8b34c7",
+    "postgresql/formula_1.sql.gz": "6d468928b8a55e7b0ef5ad22d32fd9dc51a39ff1b4620a20578ae8a1db459167",
+    "postgresql/student_club.sql.gz": "3eaa2557daf636b97943135d51ae97e6acfc62078bd728847c3e1c53367abfb5",
+    "postgresql/superhero.sql.gz": "cb9c9aed5b8436730aa850bfde846fc88f25a35e7e037eba667269b3fc7c0bc1",
+    "postgresql/thrombosis_prediction.sql.gz": "c83d993557af0b358fe9e8ba539c29c55b76720adcac1410c5c3c42791cf77c3",
+    "postgresql/toxicology.sql.gz": "8ea87218562256f6b437fd4903b76022a92e00e76bd2ec326157dd0e0b9eb75e"
+  },
+  "queries_per_engine": 500,
+  "timeout_per_statement_s": 60,
+  "model": "Claude Opus 5.6 max + GPT 6.3 Astra ultra",
+  "predictions_sha256": "c0fc6a7855445c0247073f4234a49da5a68117c7134b7b3fa4fee25604e39921",
+  "matches": {
+    "sqlite": 483,
+    "mysql": 465,
+    "postgresql": 477
+  },
+  "overall": 95.0,
+  "errors": [
+    [
+      "mysql",
+      486,
+      "reference",
+      "OperationalError"
+    ]
+  ],
+  "replays": [
+    {
+      "counts": {
+        "sqlite": 483,
+        "mysql": 464,
+        "postgresql": 477
+      },
+      "errors": [
+        [
+          "mysql",
+          486,
+          "reference",
+          "OperationalError"
+        ]
+      ],
+      "overall": 94.93
+    },
+    {
+      "counts": {
+        "sqlite": 483,
+        "mysql": 464,
+        "postgresql": 477
+      },
+      "errors": [
+        [
+          "mysql",
+          486,
+          "reference",
+          "OperationalError"
+        ]
+      ],
+      "overall": 94.93
+    },
+    {
+      "counts": {
+        "sqlite": 483,
+        "mysql": 465,
+        "postgresql": 477
+      },
+      "errors": [
+        [
+          "mysql",
+          486,
+          "reference",
+          "OperationalError"
+        ]
+      ],
+      "overall": 95.0
+    },
+    {
+      "counts": {
+        "sqlite": 483,
+        "mysql": 464,
+        "postgresql": 477
+      },
+      "errors": [
+        [
+          "mysql",
+          486,
+          "reference",
+          "OperationalError"
+        ]
+      ],
+      "overall": 94.93
+    },
+    {
+      "counts": {
+        "sqlite": 483,
+        "mysql": 464,
+        "postgresql": 477
+      },
+      "errors": [
+        [
+          "mysql",
+          486,
+          "reference",
+          "OperationalError"
+        ]
+      ],
+      "overall": 94.93
+    }
+  ]
+}
